@@ -1,0 +1,11 @@
+data/raw/*
+data/processed/*
+outputs/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!outputs/.gitkeep
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
